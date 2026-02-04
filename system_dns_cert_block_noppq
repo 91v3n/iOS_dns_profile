@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+
+  <key>PayloadType</key>
+  <string>Configuration</string>
+
+  <key>PayloadVersion</key>
+  <integer>1</integer>
+
+  <key>PayloadIdentifier</key>
+  <string>io.nextdns.apple.ocsp.split.tls</string>
+
+  <key>PayloadUUID</key>
+  <string>F3A9B0D4-1C3A-4B9E-9E21-OCSPSPLITTLS01</string>
+
+  <key>PayloadDisplayName</key>
+  <string>SystemDNS + CertBlock</string>
+
+  <key>PayloadDescription</key>
+  <string>Uses NextDNS over TLS only for Apple and DigiCert OCSP/CRL domains. All other traffic uses the system DNS.</string>
+
+  <key>PayloadScope</key>
+  <string>System</string>
+
+  <key>PayloadContent</key>
+  <array>
+    <dict>
+
+      <key>PayloadType</key>
+      <string>com.apple.dnsSettings.managed</string>
+
+      <key>PayloadVersion</key>
+      <integer>1</integer>
+
+      <key>PayloadIdentifier</key>
+      <string>io.nextdns.apple.ocsp.split.tls.dns</string>
+
+      <key>PayloadUUID</key>
+      <string>8A6F4E2D-5B19-4F3C-8E21-OCSPSPLITTLS02</string>
+
+      <key>PayloadDisplayName</key>
+      <string>SystemDNS + CertBlock</string>
+
+      <key>PayloadOrganization</key>
+      <string>NextDNS</string>
+
+      <key>DNSSettings</key>
+      <dict>
+
+        <key>DNSProtocol</key>
+        <string>TLS</string>
+
+        <key>ServerName</key>
+        <string>!!!YourDns!!!</string>
+
+        <key>SupplementalMatchDomains</key>
+        <array>
+          <string>ocsp.apple.com</string>
+          <string>ocsp2.apple.com</string>
+          <string>valid.apple.com</string>
+          <string>crl.apple.com</string>
+          <string>certs.apple.com</string>
+          <string>appattest.apple.com</string>
+          <string>vpp.itunes.apple.com</string>
+          <string>ocsp2-lb.apple.com</string>
+          <string>ocsp2.g.aaplimg.com</string>
+
+          <string>crl.digicert.com</string>
+          <string>crl2.digicert.com</string>
+          <string>crl3.digicert.com</string>
+          <string>crl4.digicert.com</string>
+          <string>crl5.digicert.com</string>
+
+          <string>ocsp.digicert.com</string>
+          <string>ocsp.digicert.cn</string>
+
+          <string>ocsp2-lb.apple.com.akadns.net</string>
+
+          <string>crl2.apple.com</string>
+          <string>crl3.apple.com</string>
+        </array>
+
+      </dict>
+    </dict>
+  </array>
+
+</dict>
+</plist>
